@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="UOC20222" Database="" Version="10000">
+  <Project Name="UOC20222" Path="UOC20222.project" Active="Yes"/>
+  <Project Name="UOCNGO" Path="UOCNGO/UOCNGO.project" Active="No"/>
+  <Environment>
+    <![CDATA[]]>
+  </Environment>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug" Selected="yes">
+      <Environment/>
+      <Project Name="UOC20222" ConfigName="Debug"/>
+      <Project Name="UOCNGO" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release" Selected="no">
+      <Environment/>
+      <Project Name="UOC20222" ConfigName="Release"/>
+      <Project Name="UOCNGO" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>

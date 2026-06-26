@@ -1,0 +1,7 @@
+PERSON;X6408356G;John;Smith;john.smith@example.com;My street, 25;+1-202-555-0145;30/12/1980
+PERSON;Z5446375A;Bob;Williams;bob.williams@example.com;My boulevar, 1;+5-313-777-1234;01/01/1985
+PERSON;Y3168793M;Alice;Jones;alice.jones@example.com;Other street, 11;+2-100-444-1234;28/02/1992
+DONATION;02/03/2022;X6408356G;FOOD_BANK_BCN;Food Bank from Barcelona;BARCELONA;5000.00;
+DONATION;03/04/2022;X6408356G;FESBAL;Spanish Federation of Food Banks;MADRID;2500.50
+DONATION;05/06/2022;Z5446375A;FESBAL;Spanish Federation of Food Banks;MADRID;500000.00
+DONATION;07/08/2022;Y3168793M;WCK;World Central Kitchen;UKRANIE;1000000.00
